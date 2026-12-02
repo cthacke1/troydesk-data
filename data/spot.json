@@ -1,1 +1,9 @@
-{"silver": 42.978001, "gold": 3597.300049, "as_of": "2026-12-01T23:55:23Z", "source": "gold-api.com"}
+{
+  "silver": 43.85,
+  "as_of": "2026-12-02T11:29:14Z",
+  "source": "gold-api.com XAG USD delayed",
+  "note": "Indicative delayed spot. Not COMEX. Not a dealer quote.",
+  "gold": 3633.7,
+  "gold_as_of": "2026-12-02T11:29:15Z",
+  "gold_source": "gold-api.com XAU USD delayed"
+}
