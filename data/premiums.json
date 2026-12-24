@@ -3,982 +3,982 @@
     "ase": {
       "dealers": {
         "jm": {
-          "premium_usd": 16.67,
-          "availability": "in_stock",
-          "url": "https://www.jmbullion.com/american-silver-eagle-varied-year/",
-          "verified_at": "2026-12-24T00:04:17Z"
-        },
-        "sd": {
-          "premium_usd": 7.7,
-          "availability": "in_stock",
-          "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-american-silver-eagle-coins-random-year",
-          "verified_at": "2026-12-23T23:53:53Z"
-        },
-        "apmex": {
           "premium_usd": 16.71,
           "availability": "in_stock",
+          "url": "https://www.jmbullion.com/american-silver-eagle-varied-year/",
+          "verified_at": "2026-12-24T11:55:30Z"
+        },
+        "sd": {
+          "premium_usd": 7.67,
+          "availability": "in_stock",
+          "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-american-silver-eagle-coins-random-year",
+          "verified_at": "2026-12-24T11:48:38Z"
+        },
+        "apmex": {
+          "premium_usd": 16.75,
+          "availability": "in_stock",
           "url": "https://www.apmex.com/product/23331/1-oz-american-silver-eagle-coin-bu-random-year",
-          "verified_at": "2026-12-23T23:53:53Z"
+          "verified_at": "2026-12-24T11:48:38Z"
         },
         "money_metals": {
-          "premium_usd": 13.64,
+          "premium_usd": 13.68,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&clickref=ase&ued=https%3A%2F%2Fwww.moneymetals.com%2F1-oz-american-silver-eagle-random-year%2F262",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 6.55,
+          "premium_usd": 6.6,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/1-oz-american-silver-eagle-bu-dates-our-choice.html",
-          "verified_at": "2026-12-23T23:53:57Z"
+          "verified_at": "2026-12-24T11:48:42Z"
         },
         "bgasc": {
-          "premium_usd": 14.25,
+          "premium_usd": 14.32,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-american-silver-eagle-coins-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 7.65,
+          "premium_usd": 7.54,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/american-silver-eagle-1-oz-coin/",
-          "verified_at": "2026-12-23T23:53:58Z"
+          "verified_at": "2026-12-24T11:48:43Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-oz-silver-american-eagle-bu-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 12.47,
+          "premium_usd": 12.4,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/random-date-american-silver-eagle-1-oz-1-bu-x-ase-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 8.47,
+          "premium_usd": 8.53,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-american-silver-eagle/",
-          "verified_at": "2026-12-23T23:54:51Z"
+          "verified_at": "2026-12-24T11:49:39Z"
         },
         "bold": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.boldpreciousmetals.com/product/7388/1-oz-american-silver-eagle-bu-random-type-2",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "bullionstandard": {
-          "premium_usd": 5.55,
+          "premium_usd": 5.62,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/silver-american-eagle-bu-year-varies-p",
-          "verified_at": "2026-12-23T23:55:36Z"
+          "verified_at": "2026-12-24T11:50:23Z"
         },
         "pinehurst": {
-          "premium_usd": 7.77,
+          "premium_usd": 7.84,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/1-american-silver-eagle-1-oz-random-year-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:55:55Z"
+          "verified_at": "2026-12-24T11:50:43Z"
         },
         "kitco": {
-          "premium_usd": 15.22,
+          "premium_usd": 15.25,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F3004%2F1-oz-Silver-American-Eagle-Coin-999-3004",
-          "verified_at": "2026-12-23T23:56:20Z"
+          "verified_at": "2026-12-24T11:51:08Z"
         },
         "gainesville": {
-          "premium_usd": 12.3,
+          "premium_usd": 12.33,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/158754/buy-american-silver-eagle",
-          "verified_at": "2026-12-23T23:56:25Z"
+          "verified_at": "2026-12-24T11:51:12Z"
         },
         "pimbex": {
-          "premium_usd": 9.06,
+          "premium_usd": 9.12,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-american-silver-eagle-coin/",
-          "verified_at": "2026-12-23T23:56:30Z"
+          "verified_at": "2026-12-24T11:51:16Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 9.97,
+          "premium_usd": 10.01,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/1-oz-american-silver-eagle-bu-_-random-year",
-          "verified_at": "2026-12-23T23:56:41Z"
+          "verified_at": "2026-12-24T11:51:28Z"
         }
       }
     },
     "silver_maple": {
       "dealers": {
         "jm": {
-          "premium_usd": 11.57,
+          "premium_usd": 11.59,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/canadian-silver-maple-leaf-varied-year/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 11.7,
+          "premium_usd": 11.66,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2Fcanadian-silver-maple-leaf-coin-random-year",
-          "verified_at": "2026-12-23T23:53:59Z"
+          "verified_at": "2026-12-24T11:48:44Z"
         },
         "apmex": {
-          "premium_usd": 11.71,
+          "premium_usd": 11.75,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/1090/1-oz-canadian-silver-maple-leaf-coin-bu-random-year",
-          "verified_at": "2026-12-23T23:53:59Z"
+          "verified_at": "2026-12-24T11:48:44Z"
         },
         "money_metals": {
-          "premium_usd": 11.54,
+          "premium_usd": 11.58,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&clickref=silver_maple&ued=https%3A%2F%2Fwww.moneymetals.com%2Fcanadian-maple-leaf-king-charles-iii-1-troy-oz-silver-9999-pure%2F1018",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 4.8,
+          "premium_usd": 4.85,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/random-date-silver-maple-leaf.html",
-          "verified_at": "2026-12-23T23:54:03Z"
+          "verified_at": "2026-12-24T11:48:48Z"
         },
         "bgasc": {
-          "premium_usd": 9.05,
+          "premium_usd": 9.12,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-canadian-silver-maple-leaf-coin-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 5.26,
+          "premium_usd": 5.33,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/canadian-silver-maple-1-oz-coin/",
-          "verified_at": "2026-12-23T23:54:04Z"
+          "verified_at": "2026-12-24T11:48:49Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-oz-silver-canadian-maple-leaf-bu-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 10.59,
+          "premium_usd": 10.65,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/canada-silver-maple-leaf-1-oz-5-bu-random-date-x-cml-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 6.14,
+          "premium_usd": 6.2,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-canadian-silver-maple-leaf/",
-          "verified_at": "2026-12-23T23:54:54Z"
+          "verified_at": "2026-12-24T11:49:41Z"
         },
         "bold": {
-          "premium_usd": 5.68,
+          "premium_usd": 5.71,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/988/silver-canadian-maple-leaf-random-date-1-oz",
-          "verified_at": "2026-12-23T23:55:26Z"
+          "verified_at": "2026-12-24T11:50:13Z"
         },
         "bullionstandard": {
-          "premium_usd": 4.06,
+          "premium_usd": 4.13,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-canadian-silver-maple-leaf-year-varies-p",
-          "verified_at": "2026-12-23T23:55:37Z"
+          "verified_at": "2026-12-24T11:50:24Z"
         },
         "pinehurst": {
-          "premium_usd": 7.07,
+          "premium_usd": 7.14,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/5-silver-canadian-maple-leaf-1-oz-random-year-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:55:56Z"
+          "verified_at": "2026-12-24T11:50:45Z"
         },
         "gainesville": {
-          "premium_usd": 11.23,
+          "premium_usd": 11.25,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/160025/1-oz-canadian-maple-leaf-silver",
-          "verified_at": "2026-12-23T23:56:26Z"
+          "verified_at": "2026-12-24T11:51:13Z"
         },
         "pimbex": {
-          "premium_usd": 5.51,
+          "premium_usd": 5.57,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-canadian-silver-maple-leaf-coin/",
-          "verified_at": "2026-12-23T23:56:30Z"
+          "verified_at": "2026-12-24T11:51:17Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 6.72,
+          "premium_usd": 6.76,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/silver-maple-leaf-1-oz-uncirculated-_-random-year",
-          "verified_at": "2026-12-23T23:56:41Z"
+          "verified_at": "2026-12-24T11:51:29Z"
         }
       }
     },
     "oz1_bar": {
       "dealers": {
         "jm": {
-          "premium_usd": 11.57,
+          "premium_usd": 11.59,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-oz-silver-bar/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 7.2,
+          "premium_usd": 7.17,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2Fgeneric-1-oz-silver-bar-999-fine-silver",
-          "verified_at": "2026-12-23T23:54:05Z"
+          "verified_at": "2026-12-24T11:48:50Z"
         },
         "apmex": {
-          "premium_usd": 11.73,
+          "premium_usd": 11.75,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/27086/1-oz-silver-bar-apmex",
-          "verified_at": "2026-12-23T23:54:06Z"
+          "verified_at": "2026-12-24T11:48:51Z"
         },
         "money_metals": {
-          "premium_usd": 11.34,
+          "premium_usd": 11.38,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&clickref=oz1_bar&ued=https%3A%2F%2Fwww.moneymetals.com%2F1-oz-generic-silver-bar%2F153",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 3.7,
+          "premium_usd": 3.75,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/secondary-market-1-oz-silver-bar-999-fine.html",
-          "verified_at": "2026-12-23T23:54:10Z"
+          "verified_at": "2026-12-24T11:48:55Z"
         },
         "bgasc": {
-          "premium_usd": 9.95,
+          "premium_usd": 10.02,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-silver-bars-secondary-market-random-assorted",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 3.92,
+          "premium_usd": 3.85,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/1-oz-silver-bar-any-mint-any-condition/",
-          "verified_at": "2026-12-23T23:54:10Z"
+          "verified_at": "2026-12-24T11:48:56Z"
         },
         "bullionexchanges": {
-          "premium_usd": 3.6,
-          "availability": "in_stock",
+          "premium_usd": null,
+          "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-oz-generic-silver-bars-999-fine",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 9.43,
+          "premium_usd": 9.54,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/1-oz-silver-bar-random-brand-secondary-market-999-fine-silver-bar-1oz-random/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 4.56,
+          "premium_usd": 4.63,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-assorted-silver-bar/",
-          "verified_at": "2026-12-23T23:54:56Z"
+          "verified_at": "2026-12-24T11:49:43Z"
         },
         "bold": {
-          "premium_usd": 4.88,
+          "premium_usd": 4.91,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/3896/golden-state-mint-1-oz-silver-bar",
-          "verified_at": "2026-12-23T23:55:28Z"
+          "verified_at": "2026-12-24T11:50:14Z"
         },
         "bullionstandard": {
-          "premium_usd": 2.96,
+          "premium_usd": 3.03,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-silver-bar-brand-varies-secondary-market-p",
-          "verified_at": "2026-12-23T23:55:39Z"
+          "verified_at": "2026-12-24T11:50:26Z"
         },
         "pinehurst": {
           "premium_usd": null,
           "availability": "manual",
           "url": "https://pinehurstcoins.com/product/1-troy-oz-sunshine-mint-999-fine-silver-bar-mint-mark-si-sealed/",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "kitco": {
-          "premium_usd": 8.72,
+          "premium_usd": 8.75,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F1000%2F1-oz-Silver-Bar-999-1000",
-          "verified_at": "2026-12-23T23:56:21Z"
+          "verified_at": "2026-12-24T11:51:08Z"
         },
         "gainesville": {
-          "premium_usd": 0.88,
+          "premium_usd": 0.9,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/154870/1-oz-morgan-design-silver-bars-999-fine",
-          "verified_at": "2026-12-23T23:56:26Z"
+          "verified_at": "2026-12-24T11:51:13Z"
         },
         "pimbex": {
-          "premium_usd": 3.86,
+          "premium_usd": 3.92,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-silver-bar/",
-          "verified_at": "2026-12-23T23:56:31Z"
+          "verified_at": "2026-12-24T11:51:18Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 3.46,
+          "premium_usd": 3.5,
           "availability": "out_of_stock",
           "url": "https://www.goldeneaglecoin.com/item/random-manufacturer-silver-bar-1-oz",
-          "verified_at": "2026-12-23T23:56:42Z"
+          "verified_at": "2026-12-24T11:51:29Z"
         }
       }
     },
     "gold_eagle": {
       "dealers": {
         "jm": {
-          "premium_usd": 323.52,
+          "premium_usd": 323.86,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-oz-american-gold-eagle/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 218.07,
+          "premium_usd": 209.58,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-american-gold-eagle-coin-random-year-bu",
-          "verified_at": "2026-12-23T23:54:11Z"
+          "verified_at": "2026-12-24T11:48:57Z"
         },
         "apmex": {
-          "premium_usd": 219.28,
+          "premium_usd": 218.81,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/1/1-oz-american-gold-eagle-coin-bu-random-year",
-          "verified_at": "2026-12-23T23:54:11Z"
+          "verified_at": "2026-12-24T11:48:57Z"
         },
         "money_metals": {
-          "premium_usd": 328.84,
+          "premium_usd": 328.77,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&clickref=gold_eagle&ued=https%3A%2F%2Fwww.moneymetals.com%2F1-oz-american-gold-eagle-coin-type-2%2F954",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 201.63,
+          "premium_usd": 202.36,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/random-date-1oz-gold-eagle.html",
-          "verified_at": "2026-12-23T23:54:15Z"
+          "verified_at": "2026-12-24T11:49:01Z"
         },
         "bgasc": {
-          "premium_usd": 276.67,
+          "premium_usd": 277.39,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-american-gold-eagle-coin-ry",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 238.95,
+          "premium_usd": 219.78,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/american-gold-eagle-1-oz-coin/",
-          "verified_at": "2026-12-23T23:54:16Z"
+          "verified_at": "2026-12-24T11:49:02Z"
         },
         "bullionexchanges": {
-          "premium_usd": 179.59,
+          "premium_usd": 180.92,
           "availability": "in_stock",
           "url": "https://bullionexchanges.com/1-oz-american-eagle-gold-coin-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 360.17,
+          "premium_usd": 373.47,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/american-gold-eagle-1-oz-50-bu-random-date-x-age-50-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 286.4,
+          "premium_usd": 288.14,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-american-gold-eagle/",
-          "verified_at": "2026-12-23T23:54:59Z"
+          "verified_at": "2026-12-24T11:49:46Z"
         },
         "bold": {
-          "premium_usd": 251.09,
+          "premium_usd": 243.62,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/1954/gold-american-eagle-random-date-1-oz",
-          "verified_at": "2026-12-23T23:55:28Z"
+          "verified_at": "2026-12-24T11:50:14Z"
         },
         "bullionstandard": {
-          "premium_usd": 252.6,
+          "premium_usd": 254.99,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-gold-eagle-bu-year-varies-p",
-          "verified_at": "2026-12-23T23:55:40Z"
+          "verified_at": "2026-12-24T11:50:27Z"
         },
         "pinehurst": {
-          "premium_usd": 204.07,
+          "premium_usd": 206.1,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/50-american-gold-eagle-1-oz-random-year-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:56:00Z"
+          "verified_at": "2026-12-24T11:50:48Z"
         },
         "kitco": {
-          "premium_usd": 289.19,
+          "premium_usd": 290.22,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F3000%2F1-oz-Gold-American-Eagle-Coin-9167-3000",
-          "verified_at": "2026-12-23T23:56:22Z"
+          "verified_at": "2026-12-24T11:51:09Z"
         },
         "gainesville": {
-          "premium_usd": 207.53,
+          "premium_usd": 206.98,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/167227/1oz-gold-eagle-coins-dates-of-our-choice",
-          "verified_at": "2026-12-23T23:56:27Z"
+          "verified_at": "2026-12-24T11:51:13Z"
         },
         "pimbex": {
-          "premium_usd": 251.11,
+          "premium_usd": 253.23,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-american-gold-eagle-coin/",
-          "verified_at": "2026-12-23T23:56:32Z"
+          "verified_at": "2026-12-24T11:51:19Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 286.06,
+          "premium_usd": 287.63,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/american-gold-eagle-1-oz-uncirculated-_-random-year",
-          "verified_at": "2026-12-23T23:56:42Z"
+          "verified_at": "2026-12-24T11:51:29Z"
         }
       }
     },
     "gold_buffalo": {
       "dealers": {
         "jm": {
-          "premium_usd": 423.52,
+          "premium_usd": 423.86,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-oz-american-gold-buffalo-vy/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 343.07,
+          "premium_usd": 336.31,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-american-gold-buffalo-coin-random-year",
-          "verified_at": "2026-12-23T23:54:17Z"
+          "verified_at": "2026-12-24T11:49:03Z"
         },
         "apmex": {
-          "premium_usd": 434.28,
+          "premium_usd": 433.81,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/39598/1-oz-gold-buffalo-bu-random-year",
-          "verified_at": "2026-12-23T23:54:18Z"
+          "verified_at": "2026-12-24T11:49:04Z"
         },
         "money_metals": {
-          "premium_usd": 399.84,
+          "premium_usd": 399.77,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&ued=https%3A%2F%2Fwww.moneymetals.com%2Famerican-buffalo-gold-coin%2F18",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 279.89,
+          "premium_usd": 280.62,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/random-date-1oz-gold-buffalo.html",
-          "verified_at": "2026-12-23T23:54:22Z"
+          "verified_at": "2026-12-24T11:49:08Z"
         },
         "bgasc": {
-          "premium_usd": 361.87,
+          "premium_usd": 362.59,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-american-gold-buffalo-coin-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 272.26,
+          "premium_usd": 274.69,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/american-gold-buffalo-1-oz-coin/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-oz-gold-american-buffalo-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 393.27,
+          "premium_usd": 392.15,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/american-gold-buffalo-1-oz-50-bu-random-date-x-buff-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 336.78,
+          "premium_usd": 338.87,
           "availability": "out_of_stock",
           "url": "https://milesfranklin.com/product/1-ounce-american-gold-buffalo-random-year/",
-          "verified_at": "2026-12-23T23:55:01Z"
+          "verified_at": "2026-12-24T11:49:48Z"
         },
         "bold": {
-          "premium_usd": 342.69,
+          "premium_usd": 341.52,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/1973/gold-1-oz-america-buffalo-bu-random-date",
-          "verified_at": "2026-12-23T23:55:29Z"
+          "verified_at": "2026-12-24T11:50:15Z"
         },
         "bullionstandard": {
-          "premium_usd": 307.78,
+          "premium_usd": 310.57,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-gold-buffalo-bu-year-varies-p",
-          "verified_at": "2026-12-23T23:55:41Z"
+          "verified_at": "2026-12-24T11:50:29Z"
         },
         "pinehurst": {
-          "premium_usd": 185.95,
+          "premium_usd": 187.85,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/2027-50-american-gold-buffalo-1-oz-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:56:02Z"
+          "verified_at": "2026-12-24T11:50:50Z"
         },
         "kitco": {
-          "premium_usd": 390.19,
+          "premium_usd": 389.82,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F2460%2F1-oz-Gold-American-Buffalo-Coin-9999-2460",
-          "verified_at": "2026-12-23T23:56:22Z"
+          "verified_at": "2026-12-24T11:51:09Z"
         },
         "gainesville": {
           "premium_usd": 290.68,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/159910/gold-american-buffalo-1-oz",
-          "verified_at": "2026-12-23T23:56:27Z"
+          "verified_at": "2026-12-24T11:51:14Z"
         },
         "pimbex": {
-          "premium_usd": 305.46,
+          "premium_usd": 307.99,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-american-gold-buffalo-coin/",
-          "verified_at": "2026-12-23T23:56:33Z"
+          "verified_at": "2026-12-24T11:51:20Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 304.23,
+          "premium_usd": 305.92,
           "availability": "out_of_stock",
           "url": "https://www.goldeneaglecoin.com/item/uncirculated-gold-buffalo-coin-one-ounce-_random-year",
-          "verified_at": "2026-12-23T23:56:43Z"
+          "verified_at": "2026-12-24T11:51:30Z"
         }
       }
     },
     "gold_eagle_tenth": {
       "dealers": {
         "jm": {
-          "premium_usd": 106.14,
+          "premium_usd": 106.12,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-10-oz-american-gold-eagle/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 74.55,
+          "premium_usd": 74.25,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-10-oz-gold-american-eagle-coin-random-dates",
-          "verified_at": "2026-12-23T23:54:23Z"
+          "verified_at": "2026-12-24T11:49:09Z"
         },
         "apmex": {
-          "premium_usd": 90.92,
+          "premium_usd": 90.87,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/4/1-10-oz-american-gold-eagle-coin-bu-random-year",
-          "verified_at": "2026-12-23T23:54:24Z"
+          "verified_at": "2026-12-24T11:49:10Z"
         },
         "money_metals": {
-          "premium_usd": 106.09,
+          "premium_usd": 106.08,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&ued=https%3A%2F%2Fwww.moneymetals.com%2F2021-1-10-oz-american-gold-eagle-coin-type-2%2F606",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 65.16,
+          "premium_usd": 65.23,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/random-date-1-10oz-gold-eagle.html",
-          "verified_at": "2026-12-23T23:54:28Z"
+          "verified_at": "2026-12-24T11:49:14Z"
         },
         "bgasc": {
-          "premium_usd": 90.16,
+          "premium_usd": 90.23,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-10-oz-american-gold-eagle-coin-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 81.8,
+          "premium_usd": 78.14,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/american-gold-eagle-1-10-oz-coin/",
-          "verified_at": "2026-12-23T23:54:28Z"
+          "verified_at": "2026-12-24T11:49:15Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-10-oz-gold-american-eagle-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 79.43,
+          "premium_usd": 80.94,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/american-gold-eagle-1-10-oz-5-bu-random-date-x-age-5-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 84.51,
+          "premium_usd": 85.1,
           "availability": "out_of_stock",
           "url": "https://milesfranklin.com/product/1-10-ounce-gold-american-eagle/",
-          "verified_at": "2026-12-23T23:55:04Z"
+          "verified_at": "2026-12-24T11:49:51Z"
         },
         "bold": {
-          "premium_usd": 116.28,
+          "premium_usd": 116.48,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/71/gold-american-eagle-random-date-1-10-oz",
-          "verified_at": "2026-12-23T23:55:29Z"
+          "verified_at": "2026-12-24T11:50:15Z"
         },
         "bullionstandard": {
-          "premium_usd": 55.31,
+          "premium_usd": 55.77,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/110-oz-gold-eagle-bu-year-varies-p",
-          "verified_at": "2026-12-23T23:55:42Z"
+          "verified_at": "2026-12-24T11:50:30Z"
         },
         "pinehurst": {
-          "premium_usd": 51.21,
+          "premium_usd": 51.63,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/2027-5-american-gold-eagle-1-10-oz-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:56:04Z"
+          "verified_at": "2026-12-24T11:50:51Z"
         },
         "kitco": {
           "premium_usd": null,
           "availability": "manual",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F3003%2F1-10-oz-Gold-American-Eagle-Coin-9167-3003",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "gainesville": {
-          "premium_usd": 70.14,
+          "premium_usd": 70.41,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/182000/2026-1-10-oz-american-gold-eagle",
-          "verified_at": "2026-12-23T23:56:27Z"
+          "verified_at": "2026-12-24T11:51:14Z"
         },
         "pimbex": {
-          "premium_usd": 67.67,
+          "premium_usd": 68.05,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-10-oz-american-gold-eagle-coin/",
-          "verified_at": "2026-12-23T23:56:34Z"
+          "verified_at": "2026-12-24T11:51:21Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 52.22,
+          "premium_usd": 52.54,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/american-gold-eagle-1-10-oz-uncirculated-_-random-year",
-          "verified_at": "2026-12-23T23:56:43Z"
+          "verified_at": "2026-12-24T11:51:30Z"
         }
       }
     },
     "oz10_bar": {
       "dealers": {
         "jm": {
-          "premium_usd": 94.62,
+          "premium_usd": 95.06,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/10-oz-silver-bar/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 57.05,
+          "premium_usd": 56.66,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2Fgeneric-10-oz-silver-bullion-bars",
-          "verified_at": "2026-12-23T23:54:29Z"
+          "verified_at": "2026-12-24T11:49:16Z"
         },
         "apmex": {
-          "premium_usd": 117.32,
+          "premium_usd": 117.46,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/27087/10-oz-silver-bar-apmex",
-          "verified_at": "2026-12-23T23:54:30Z"
+          "verified_at": "2026-12-24T11:49:16Z"
         },
         "money_metals": {
-          "premium_usd": 46.42,
+          "premium_usd": 46.76,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=88985&awinaffid=3101466&ued=https%3A%2F%2Fwww.moneymetals.com%2F10-oz-generic-silver-bar%2F37",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "monument": {
-          "premium_usd": 30.02,
+          "premium_usd": 30.46,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/10-oz-silver-bar-999-fine-random.html",
-          "verified_at": "2026-12-23T23:54:34Z"
+          "verified_at": "2026-12-24T11:49:20Z"
         },
         "bgasc": {
-          "premium_usd": 73.52,
+          "premium_usd": 74.16,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/10-oz-silver-bars-secondary-market-random-assorted",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 35.02,
+          "premium_usd": 34.07,
           "availability": "out_of_stock",
           "url": "https://www.herobullion.com/10-oz-silver-bar-any-mint-any-condition/",
-          "verified_at": "2026-12-23T23:54:34Z"
+          "verified_at": "2026-12-24T11:49:21Z"
         },
         "bullionexchanges": {
-          "premium_usd": 24.02,
+          "premium_usd": 24.66,
           "availability": "in_stock",
           "url": "https://bullionexchanges.com/10-oz-generic-silver-bar",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://libertycoin.com/product/10-oz-silver-bar-random-brand-cast-secondary-market-999-fine-silver-bar-10oz-random-cast/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 42.07,
+          "premium_usd": 42.64,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/10-ounce-silver-bar/",
-          "verified_at": "2026-12-23T23:55:06Z"
+          "verified_at": "2026-12-24T11:49:53Z"
         },
         "bold": {
-          "premium_usd": 30.72,
+          "premium_usd": 29.06,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/498/silver-10-oz-random-bar-our-choice",
-          "verified_at": "2026-12-23T23:55:30Z"
+          "verified_at": "2026-12-24T11:50:16Z"
         },
         "bullionstandard": {
-          "premium_usd": 28.52,
+          "premium_usd": 29.24,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/10-oz-silver-bar-brand-varies-ira-eligible-p",
-          "verified_at": "2026-12-23T23:55:43Z"
+          "verified_at": "2026-12-24T11:50:31Z"
         },
         "pinehurst": {
-          "premium_usd": 35.77,
+          "premium_usd": 36.34,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/10-troy-oz-american-flag-999-fine-silver-bar/",
-          "verified_at": "2026-12-23T23:56:05Z"
+          "verified_at": "2026-12-24T11:50:53Z"
         },
         "kitco": {
-          "premium_usd": 55.72,
+          "premium_usd": 55.96,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F1003%2F10-oz-Silver-Bar-999-1003",
-          "verified_at": "2026-12-23T23:56:23Z"
+          "verified_at": "2026-12-24T11:51:10Z"
         },
         "gainesville": {
-          "premium_usd": 8.9,
+          "premium_usd": 8.93,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/169325/10-oz-silver-bar-random-design-999-pure",
-          "verified_at": "2026-12-23T23:56:28Z"
+          "verified_at": "2026-12-24T11:51:15Z"
         },
         "pimbex": {
-          "premium_usd": 34.61,
+          "premium_usd": 35.18,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/10-oz-silver-bar-various-brands/",
-          "verified_at": "2026-12-23T23:56:34Z"
+          "verified_at": "2026-12-24T11:51:21Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 34.22,
+          "premium_usd": 34.56,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/random-manufacturer-silver-bar-10-oz-",
-          "verified_at": "2026-12-23T23:56:44Z"
+          "verified_at": "2026-12-24T11:51:30Z"
         }
       }
     },
     "oz5_bar": {
       "dealers": {
         "jm": {
-          "premium_usd": 55.31,
+          "premium_usd": 55.53,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/5-oz-silver-bar/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 38.53,
+          "premium_usd": 38.31,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2Fgeneric-5-oz-silver-bullion-bar",
-          "verified_at": "2026-12-23T23:54:35Z"
+          "verified_at": "2026-12-24T11:49:22Z"
         },
         "apmex": {
-          "premium_usd": 41.16,
+          "premium_usd": 41.23,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/10449/5-oz-silver-bar-secondary-market",
-          "verified_at": "2026-12-23T23:54:36Z"
+          "verified_at": "2026-12-24T11:49:22Z"
         },
         "monument": {
-          "premium_usd": 15.01,
+          "premium_usd": 15.23,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/secondary-market-5-oz-silver-bar-999-fine.html",
-          "verified_at": "2026-12-23T23:54:36Z"
+          "verified_at": "2026-12-24T11:49:22Z"
         },
         "bgasc": {
-          "premium_usd": 48.26,
+          "premium_usd": 48.58,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/5-oz-silver-bars-secondary-market-random-assorted",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 16.21,
-          "availability": "in_stock",
+          "premium_usd": 15.7,
+          "availability": "out_of_stock",
           "url": "https://www.herobullion.com/5-oz-silver-bar-any-mint-any-condition/",
-          "verified_at": "2026-12-23T23:54:36Z"
+          "verified_at": "2026-12-24T11:49:23Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/5-oz-generic-silver-bar",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://libertycoin.com/product/5-oz-silver-bar-random-brand-secondary-market-999-fine-silver-bar-5oz-random/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 21.03,
+          "premium_usd": 21.32,
           "availability": "out_of_stock",
           "url": "https://milesfranklin.com/product/5-ounce-silver-bar/",
-          "verified_at": "2026-12-23T23:55:08Z"
+          "verified_at": "2026-12-24T11:49:55Z"
         },
         "bold": {
-          "premium_usd": 21.11,
+          "premium_usd": 20.33,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/482/silver-5-oz-random-bar-our-choice",
-          "verified_at": "2026-12-23T23:55:31Z"
+          "verified_at": "2026-12-24T11:50:17Z"
         },
         "bullionstandard": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.bullionstandard.com/metal/5-oz-silver-bar-brand-varies-p",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "pinehurst": {
-          "premium_usd": 27.88,
+          "premium_usd": 28.17,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/5-troy-oz-american-flag-999-fine-silver-bar-sealed/",
-          "verified_at": "2026-12-23T23:56:07Z"
+          "verified_at": "2026-12-24T11:50:55Z"
         },
         "kitco": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F1002%2F5-oz-Silver-Bar-999-1002",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "gainesville": {
           "premium_usd": null,
           "availability": "manual",
           "url": "https://www.gainesvillecoins.com/products/159825/generic-5oz-silver-bars",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "pimbex": {
-          "premium_usd": 26.06,
+          "premium_usd": 26.34,
           "availability": "out_of_stock",
           "url": "https://www.pimbex.com/purchase-bullion/5-oz-silver-bar/",
-          "verified_at": "2026-12-23T23:56:35Z"
+          "verified_at": "2026-12-24T11:51:22Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 19.86,
+          "premium_usd": 20.03,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/random-manufacturer-silver-bar-5-oz",
-          "verified_at": "2026-12-23T23:56:44Z"
+          "verified_at": "2026-12-24T11:51:31Z"
         }
       }
     },
     "oz100_bar": {
       "dealers": {
         "sd": {
-          "premium_usd": 470.55,
+          "premium_usd": 465.75,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F100-oz-generic-silver-bullion-bars",
-          "verified_at": "2026-12-23T23:54:37Z"
+          "verified_at": "2026-12-24T11:49:23Z"
         },
         "apmex": {
-          "premium_usd": 473.25,
+          "premium_usd": 474.65,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/69643/100-oz-silver-bar-secondary-market",
-          "verified_at": "2026-12-23T23:54:37Z"
+          "verified_at": "2026-12-24T11:49:23Z"
         },
         "monument": {
-          "premium_usd": 100.25,
+          "premium_usd": 104.65,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/100oz-our-choice-silver-bar.html",
-          "verified_at": "2026-12-23T23:54:37Z"
+          "verified_at": "2026-12-24T11:49:23Z"
         },
         "bgasc": {
-          "premium_usd": 765.25,
+          "premium_usd": 770.65,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/100-oz-silver-bars-secondary-market-random-assorted",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 212.53,
+          "premium_usd": 202.25,
           "availability": "out_of_stock",
           "url": "https://www.herobullion.com/100-oz-silver-bar-any-mint-any-condition/",
-          "verified_at": "2026-12-23T23:54:38Z"
+          "verified_at": "2026-12-24T11:49:24Z"
         },
         "milesfranklin": {
-          "premium_usd": 312.53,
+          "premium_usd": 317.36,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/100-ounce-silver-bar-999-fine/",
-          "verified_at": "2026-12-23T23:55:11Z"
+          "verified_at": "2026-12-24T11:49:57Z"
         },
         "bold": {
-          "premium_usd": 205.25,
+          "premium_usd": 185.65,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/510/silver-100-oz-random-bar-our-choice",
-          "verified_at": "2026-12-23T23:55:31Z"
+          "verified_at": "2026-12-24T11:50:18Z"
         },
         "bullionstandard": {
-          "premium_usd": 236.05,
+          "premium_usd": 242.79,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/100-oz-silver-bar-brand-varies-ira-eligible-p",
-          "verified_at": "2026-12-23T23:55:46Z"
+          "verified_at": "2026-12-24T11:50:33Z"
         },
         "pinehurst": {
-          "premium_usd": 307.7,
+          "premium_usd": 313.4,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/100-troy-oz-engelhard-silver-bar-999-fine-secondary-market/",
-          "verified_at": "2026-12-23T23:56:09Z"
+          "verified_at": "2026-12-24T11:50:57Z"
         },
         "kitco": {
-          "premium_usd": 377.24,
+          "premium_usd": 379.64,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F1007%2F100-oz-Silver-Bar-999-1007",
-          "verified_at": "2026-12-23T23:56:24Z"
+          "verified_at": "2026-12-24T11:51:11Z"
         },
         "pimbex": {
-          "premium_usd": 291.15,
+          "premium_usd": 296.85,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/100-oz-silver-bar/",
-          "verified_at": "2026-12-23T23:56:36Z"
+          "verified_at": "2026-12-24T11:51:23Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 172.25,
+          "premium_usd": 175.65,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/silver-bar-100-oz-999p-fine--_manufacturer-of-our-choice",
-          "verified_at": "2026-12-23T23:56:44Z"
+          "verified_at": "2026-12-24T11:51:31Z"
         }
       }
     },
     "oz1_gold_bar": {
       "dealers": {
         "jm": {
-          "premium_usd": 158.52,
+          "premium_usd": 158.3,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-oz-gold-bar/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "bgasc": {
-          "premium_usd": 128.67,
+          "premium_usd": 128.86,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-gold-bar-varied-condition-any-mint",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 63.92,
+          "premium_usd": 46.09,
           "availability": "out_of_stock",
           "url": "https://www.herobullion.com/1-oz-gold-bar-any-mint-any-condition/",
-          "verified_at": "2026-12-23T23:54:39Z"
+          "verified_at": "2026-12-24T11:49:25Z"
         },
         "milesfranklin": {
-          "premium_usd": 154.08,
+          "premium_usd": 154.79,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-gold-bar/",
-          "verified_at": "2026-12-23T23:55:13Z"
+          "verified_at": "2026-12-24T11:50:00Z"
         },
         "bold": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.boldpreciousmetals.com/product/1376/gold-bar-lbma-1-oz",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         },
         "bullionstandard": {
-          "premium_usd": 86.64,
+          "premium_usd": 87.48,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-gold-bar-brand-varies-9999-carded-p",
-          "verified_at": "2026-12-23T23:55:47Z"
+          "verified_at": "2026-12-24T11:50:35Z"
         },
         "pinehurst": {
-          "premium_usd": 134.77,
+          "premium_usd": 135.34,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/1-troy-oz-sunshine-mint-gold-bar-9999-fine-sealed-in-assay-mint-mark-si/",
-          "verified_at": "2026-12-23T23:56:11Z"
+          "verified_at": "2026-12-24T11:50:58Z"
         },
         "kitco": {
-          "premium_usd": 135.19,
+          "premium_usd": 134.82,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F1009%2F1-oz-Gold-Bar-9999-1009",
-          "verified_at": "2026-12-23T23:56:24Z"
+          "verified_at": "2026-12-24T11:51:11Z"
         },
         "gainesville": {
-          "premium_usd": 80.07,
+          "premium_usd": 78.67,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/169422/1-oz-comex-approved-gold-bar-with-assay-certificate-9999-fine-various-brand-and-design",
-          "verified_at": "2026-12-23T23:56:29Z"
+          "verified_at": "2026-12-24T11:51:15Z"
         },
         "pimbex": {
-          "premium_usd": 82.92,
+          "premium_usd": 83.71,
           "availability": "out_of_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-gold-bar/",
-          "verified_at": "2026-12-23T23:56:37Z"
+          "verified_at": "2026-12-24T11:51:24Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 108.63,
+          "premium_usd": 108.28,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/one-ounce-gold-bar-_-random-manufacturer",
-          "verified_at": "2026-12-23T23:56:45Z"
+          "verified_at": "2026-12-24T11:51:32Z"
         }
       }
     },
@@ -988,79 +988,79 @@
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.jmbullion.com/1-oz-south-african-silver-krugerrand-coin-varied/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 7.7,
+          "premium_usd": 7.66,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2Fsouth-african-silver-krugerrand-coin-random-year",
-          "verified_at": "2026-12-23T23:54:40Z"
+          "verified_at": "2026-12-24T11:49:27Z"
         },
         "apmex": {
-          "premium_usd": 10.73,
+          "premium_usd": 10.75,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/206258/south-africa-1-oz-silver-krugerrand-random",
-          "verified_at": "2026-12-23T23:54:41Z"
+          "verified_at": "2026-12-24T11:49:27Z"
         },
         "monument": {
-          "premium_usd": 4.15,
+          "premium_usd": 4.2,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/south-africa-1-oz-silver-krugerrand-bu-random-date.html",
-          "verified_at": "2026-12-23T23:54:41Z"
+          "verified_at": "2026-12-24T11:49:27Z"
         },
         "bgasc": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.bgasc.com/product/1-oz-south-african-silver-krugerrand-coin-varied",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 4.56,
+          "premium_usd": 4.03,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/1-oz-south-african-silver-krugerrand/",
-          "verified_at": "2026-12-23T23:54:41Z"
+          "verified_at": "2026-12-24T11:49:28Z"
         },
         "libertycoin": {
-          "premium_usd": 10.05,
+          "premium_usd": 9.98,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/south-africa-silver-krugerrand-1-oz-1-rand-bu-random-date-x-kr-s1-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 5.88,
+          "premium_usd": 5.95,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-silver-south-african-krugerrand/",
-          "verified_at": "2026-12-23T23:55:16Z"
+          "verified_at": "2026-12-24T11:50:02Z"
         },
         "bold": {
-          "premium_usd": 5.99,
+          "premium_usd": 5.82,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/4924/1-oz-south-africa-krugerrand-silver-coin-random-date",
-          "verified_at": "2026-12-23T23:55:33Z"
+          "verified_at": "2026-12-24T11:50:19Z"
         },
         "bullionstandard": {
-          "premium_usd": 3.44,
+          "premium_usd": 3.51,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-silver-krugerrand-bu-year-varies-p",
-          "verified_at": "2026-12-23T23:55:48Z"
+          "verified_at": "2026-12-24T11:50:36Z"
         },
         "pinehurst": {
-          "premium_usd": 6.07,
+          "premium_usd": 6.14,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/2026-south-africa-silver-krugerrand-1-oz-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:56:12Z"
+          "verified_at": "2026-12-24T11:51:00Z"
         },
         "pimbex": {
-          "premium_usd": 4.26,
+          "premium_usd": 4.32,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-south-african-silver-krugerrand/",
-          "verified_at": "2026-12-23T23:56:37Z"
+          "verified_at": "2026-12-24T11:51:24Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 10.42,
+          "premium_usd": 10.46,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/south-africa-silver-krugerrand-1-ounce-_random-year",
-          "verified_at": "2026-12-23T23:56:45Z"
+          "verified_at": "2026-12-24T11:51:32Z"
         }
       }
     },
@@ -1070,361 +1070,361 @@
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.jmbullion.com/1-oz-australian-silver-kangaroo-coin-vyc/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 6.7,
+          "premium_usd": 6.67,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2Faustralian-kangaroo-silver-coin-1-oz-random-year",
-          "verified_at": "2026-12-23T23:54:42Z"
+          "verified_at": "2026-12-24T11:49:29Z"
         },
         "apmex": {
-          "premium_usd": 7.73,
+          "premium_usd": 7.75,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/176757/australia-1-oz-silver-kangaroo-bu-random-year",
-          "verified_at": "2026-12-23T23:54:43Z"
+          "verified_at": "2026-12-24T11:49:30Z"
         },
         "monument": {
-          "premium_usd": 4.35,
+          "premium_usd": 4.4,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/1-oz-australia-silver-kangaroo-bu-dates-of-our-choice.html",
-          "verified_at": "2026-12-23T23:54:43Z"
+          "verified_at": "2026-12-24T11:49:30Z"
         },
         "bgasc": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://www.bgasc.com/product/1-oz-australian-silver-kangaroo-coin-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 4.77,
+          "premium_usd": 4.25,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/1-oz-australian-silver-kangaroo-coin/",
-          "verified_at": "2026-12-23T23:54:43Z"
+          "verified_at": "2026-12-24T11:49:30Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-oz-australian-silver-kangaroo-perth-mint-bu-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 10.14,
+          "premium_usd": 10.18,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/australia-silver-kangaroo-1-oz-1-bu-random-date-x-au-kang-s1-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 4.4,
+          "premium_usd": 4.46,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-australian-silver-kangaroo/",
-          "verified_at": "2026-12-23T23:55:18Z"
+          "verified_at": "2026-12-24T11:50:04Z"
         },
         "bold": {
-          "premium_usd": 4.88,
+          "premium_usd": 4.91,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/4763/1-oz-perth-kangaroo-silver-coin-random",
-          "verified_at": "2026-12-23T23:55:33Z"
+          "verified_at": "2026-12-24T11:50:20Z"
         },
         "bullionstandard": {
-          "premium_usd": 2.93,
+          "premium_usd": 3.0,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-australian-kangaroo-silver-coin-year-varies-p",
-          "verified_at": "2026-12-23T23:55:49Z"
+          "verified_at": "2026-12-24T11:50:37Z"
         },
         "pinehurst": {
-          "premium_usd": 5.07,
+          "premium_usd": 5.14,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/random-year-1-australian-silver-kangaroo-1-oz-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:56:14Z"
+          "verified_at": "2026-12-24T11:51:02Z"
         },
         "pimbex": {
-          "premium_usd": 3.51,
+          "premium_usd": 3.57,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-australian-silver-kangaroo/",
-          "verified_at": "2026-12-23T23:56:38Z"
+          "verified_at": "2026-12-24T11:51:25Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 7.42,
+          "premium_usd": 7.46,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/australia-1-oz-silver-kangaroo-_-random-year",
-          "verified_at": "2026-12-23T23:56:45Z"
+          "verified_at": "2026-12-24T11:51:32Z"
         }
       }
     },
     "silver_britannia": {
       "dealers": {
         "jm": {
-          "premium_usd": 10.56,
+          "premium_usd": 10.59,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-oz-british-silver-britannia-coin-vy/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 5.2,
+          "premium_usd": 5.17,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-britannia-silver-coin-random-year",
-          "verified_at": "2026-12-23T23:54:44Z"
+          "verified_at": "2026-12-24T11:49:31Z"
         },
         "apmex": {
-          "premium_usd": 10.73,
+          "premium_usd": 10.76,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/53532/great-britain-1-oz-silver-britannia-bu-random-year",
-          "verified_at": "2026-12-23T23:54:45Z"
+          "verified_at": "2026-12-24T11:49:32Z"
         },
         "monument": {
-          "premium_usd": 4.9,
+          "premium_usd": 4.95,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/doc-silver-britannia.html",
-          "verified_at": "2026-12-23T23:54:45Z"
+          "verified_at": "2026-12-24T11:49:32Z"
         },
         "bgasc": {
-          "premium_usd": 9.15,
+          "premium_usd": 9.21,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-british-silver-britannia-coin-ry",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 5.39,
+          "premium_usd": 5.26,
           "availability": "out_of_stock",
           "url": "https://www.herobullion.com/1-oz-british-silver-britannia-coin/",
-          "verified_at": "2026-12-23T23:54:45Z"
+          "verified_at": "2026-12-24T11:49:32Z"
         },
         "bullionexchanges": {
-          "premium_usd": 4.8,
+          "premium_usd": 4.87,
           "availability": "in_stock",
           "url": "https://bullionexchanges.com/2027-great-britain-1-oz-silver-britannia-coin-bu",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://libertycoin.com/product/great-britain-silver-britannia-2-1-oz-bu-random-date-x-gb-brit-s2-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 5.44,
+          "premium_usd": 5.5,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-silver-britannia/",
-          "verified_at": "2026-12-23T23:55:20Z"
+          "verified_at": "2026-12-24T11:50:07Z"
         },
         "bold": {
-          "premium_usd": 5.86,
+          "premium_usd": 5.87,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/455/silver-great-britain-britannia-random-date-1-oz",
-          "verified_at": "2026-12-23T23:55:34Z"
+          "verified_at": "2026-12-24T11:50:21Z"
         },
         "bullionstandard": {
-          "premium_usd": 3.75,
+          "premium_usd": 3.82,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-great-britain-silver-britannia-999-year-varies-p",
-          "verified_at": "2026-12-23T23:55:50Z"
+          "verified_at": "2026-12-24T11:50:38Z"
         },
         "pinehurst": {
-          "premium_usd": 6.07,
+          "premium_usd": 6.14,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/2027-u-k-2-pound-silver-britannia-999-1-oz-brilliant-uncirculated/",
-          "verified_at": "2026-12-23T23:56:16Z"
+          "verified_at": "2026-12-24T11:51:04Z"
         },
         "pimbex": {
-          "premium_usd": 5.26,
+          "premium_usd": 5.32,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-british-silver-britannia-coin/",
-          "verified_at": "2026-12-23T23:56:39Z"
+          "verified_at": "2026-12-24T11:51:26Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 9.42,
+          "premium_usd": 9.46,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/britannia-1oz-silver-uncirculated-_dates-our-choice",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:32Z"
         }
       }
     },
     "silver_philharmonic": {
       "dealers": {
         "jm": {
-          "premium_usd": 10.66,
+          "premium_usd": 10.71,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/austrian-silver-philharmonic-coin-vy/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 4.7,
+          "premium_usd": 4.66,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-austrian-silver-philharmonic-coin-random-year",
-          "verified_at": "2026-12-23T23:54:47Z"
+          "verified_at": "2026-12-24T11:49:33Z"
         },
         "apmex": {
-          "premium_usd": 10.73,
+          "premium_usd": 10.76,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/55369/austria-1-oz-silver-philharmonic-random-year",
-          "verified_at": "2026-12-23T23:54:47Z"
+          "verified_at": "2026-12-24T11:49:33Z"
         },
         "monument": {
-          "premium_usd": 4.35,
+          "premium_usd": 4.4,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/random-date-1-oz-silver-philharmonic.html",
-          "verified_at": "2026-12-23T23:54:47Z"
+          "verified_at": "2026-12-24T11:49:33Z"
         },
         "bgasc": {
-          "premium_usd": 3.65,
+          "premium_usd": 3.71,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-austrian-silver-philharmonic-coin-ry",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 4.38,
+          "premium_usd": 4.22,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/1-oz-austrian-silver-philharmonic-coin/",
-          "verified_at": "2026-12-23T23:54:48Z"
+          "verified_at": "2026-12-24T11:49:34Z"
         },
         "bullionexchanges": {
-          "premium_usd": 4.1,
+          "premium_usd": 4.17,
           "availability": "in_stock",
           "url": "https://bullionexchanges.com/1-oz-austrian-silver-philharmonic-coin-bu-random-year",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 10.31,
+          "premium_usd": 10.18,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/austria-silver-philharmonic-1-oz-1-5-euro-bu-random-date-x-phil-s1-5-bu/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 5.33,
+          "premium_usd": 5.39,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-austrian-silver-philharmonic/",
-          "verified_at": "2026-12-23T23:55:23Z"
+          "verified_at": "2026-12-24T11:50:09Z"
         },
         "bold": {
-          "premium_usd": 5.68,
+          "premium_usd": 5.72,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/1466/silver-austrian-philharmonic-random-date-1-oz",
-          "verified_at": "2026-12-23T23:55:34Z"
+          "verified_at": "2026-12-24T11:50:21Z"
         },
         "bullionstandard": {
-          "premium_usd": 3.81,
+          "premium_usd": 3.87,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-austrian-silver-philharmonic-year-varies-p",
-          "verified_at": "2026-12-23T23:55:51Z"
+          "verified_at": "2026-12-24T11:50:40Z"
         },
         "pinehurst": {
-          "premium_usd": 5.17,
+          "premium_usd": 5.24,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/1-50-euro-silver-austrian-philharmonic-1-oz-bu/",
-          "verified_at": "2026-12-23T23:56:18Z"
+          "verified_at": "2026-12-24T11:51:05Z"
         },
         "pimbex": {
-          "premium_usd": 4.31,
+          "premium_usd": 4.37,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-austrian-silver-philharmonic-coin/",
-          "verified_at": "2026-12-23T23:56:40Z"
+          "verified_at": "2026-12-24T11:51:27Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 5.42,
+          "premium_usd": 5.46,
           "availability": "out_of_stock",
           "url": "https://www.goldeneaglecoin.com/item/austrian-philharmonic-silver-one-ounce-_dates-of-our-choice",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         }
       }
     },
     "silver_round_generic": {
       "dealers": {
         "jm": {
-          "premium_usd": 10.66,
+          "premium_usd": 10.69,
           "availability": "in_stock",
           "url": "https://www.jmbullion.com/1-oz-silver-round/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "sd": {
-          "premium_usd": 7.2,
+          "premium_usd": 7.17,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=78598&awinaffid=3101466&ued=https%3A%2F%2Fsdbullion.com%2F1-oz-generic-silver-rounds",
-          "verified_at": "2026-12-23T23:54:49Z"
+          "verified_at": "2026-12-24T11:49:35Z"
         },
         "apmex": {
-          "premium_usd": 8.73,
+          "premium_usd": 8.76,
           "availability": "in_stock",
           "url": "https://www.apmex.com/product/23/1-oz-silver-round-secondary-market",
-          "verified_at": "2026-12-23T23:54:50Z"
+          "verified_at": "2026-12-24T11:49:35Z"
         },
         "monument": {
-          "premium_usd": 3.7,
+          "premium_usd": 3.75,
           "availability": "in_stock",
           "url": "https://monumentmetals.com/1-oz-999-silver-round-secondary-market.html",
-          "verified_at": "2026-12-23T23:54:50Z"
+          "verified_at": "2026-12-24T11:49:35Z"
         },
         "bgasc": {
-          "premium_usd": 10.65,
+          "premium_usd": 10.71,
           "availability": "in_stock",
           "url": "https://www.bgasc.com/product/1-oz-silver-rounds-secondary-market-random-assorted",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "hero": {
-          "premium_usd": 3.25,
+          "premium_usd": 3.28,
           "availability": "in_stock",
           "url": "https://www.herobullion.com/1-oz-silver-round-any-mint-any-condition/",
-          "verified_at": "2026-12-23T23:54:50Z"
+          "verified_at": "2026-12-24T11:49:36Z"
         },
         "bullionexchanges": {
           "premium_usd": null,
           "availability": "out_of_stock",
           "url": "https://bullionexchanges.com/1-oz-silver-generic-rounds",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "libertycoin": {
-          "premium_usd": 9.06,
+          "premium_usd": 9.17,
           "availability": "in_stock",
           "url": "https://libertycoin.com/product/1-oz-silver-round-random-brand-secondary-market-999-fine-silver-rnd-1oz-random/",
-          "verified_at": "2026-12-24T00:04:17Z"
+          "verified_at": "2026-12-24T11:55:30Z"
         },
         "milesfranklin": {
-          "premium_usd": 3.88,
+          "premium_usd": 3.95,
           "availability": "in_stock",
           "url": "https://milesfranklin.com/product/1-ounce-assorted-silver-rounds/",
-          "verified_at": "2026-12-23T23:55:25Z"
+          "verified_at": "2026-12-24T11:50:11Z"
         },
         "bold": {
-          "premium_usd": 3.66,
+          "premium_usd": 3.51,
           "availability": "in_stock",
           "url": "https://www.boldpreciousmetals.com/product/1043/silver-1-oz-random-round-our-choice",
-          "verified_at": "2026-12-23T23:55:35Z"
+          "verified_at": "2026-12-24T11:50:22Z"
         },
         "bullionstandard": {
-          "premium_usd": 2.96,
+          "premium_usd": 3.03,
           "availability": "in_stock",
           "url": "https://www.bullionstandard.com/metal/1-oz-silver-round-design-varies-secondary-market-p",
-          "verified_at": "2026-12-23T23:55:53Z"
+          "verified_at": "2026-12-24T11:50:41Z"
         },
         "pinehurst": {
-          "premium_usd": 6.07,
+          "premium_usd": 6.14,
           "availability": "in_stock",
           "url": "https://pinehurstcoins.com/product/1-troy-oz-silver-round-999-fine-secondary-market/",
-          "verified_at": "2026-12-23T23:56:20Z"
+          "verified_at": "2026-12-24T11:51:07Z"
         },
         "kitco": {
-          "premium_usd": 5.87,
+          "premium_usd": 5.9,
           "availability": "in_stock",
           "url": "https://www.awin1.com/cread.php?awinmid=84579&awinaffid=3101466&ued=https%3A%2F%2Fonline.kitco.com%2Fbuy%2F1121CNT%2F1-oz-Silver-CNT-Buffalo-Round-999-1121CNT",
-          "verified_at": "2026-12-23T23:56:25Z"
+          "verified_at": "2026-12-24T11:51:12Z"
         },
         "gainesville": {
-          "premium_usd": 0.88,
+          "premium_usd": 0.9,
           "availability": "in_stock",
           "url": "https://www.gainesvillecoins.com/products/159927/generic-1-oz-silver-round-or-ingot-999-pure-silver",
-          "verified_at": "2026-12-23T23:56:29Z"
+          "verified_at": "2026-12-24T11:51:16Z"
         },
         "pimbex": {
-          "premium_usd": 3.86,
+          "premium_usd": 3.92,
           "availability": "in_stock",
           "url": "https://www.pimbex.com/purchase-bullion/1-oz-silver-round-generic/",
-          "verified_at": "2026-12-23T23:56:41Z"
+          "verified_at": "2026-12-24T11:51:28Z"
         },
         "goldeneaglecoin": {
-          "premium_usd": 12.97,
+          "premium_usd": 13.01,
           "availability": "in_stock",
           "url": "https://www.goldeneaglecoin.com/item/1-oz-silver-round-_-johnson-matthey-random-design",
-          "verified_at": "2026-12-23T23:56:46Z"
+          "verified_at": "2026-12-24T11:51:33Z"
         }
       }
     }
